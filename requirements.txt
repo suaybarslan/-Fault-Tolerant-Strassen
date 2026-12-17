@@ -1,0 +1,7 @@
+numpy
+sympy
+numba
+scipy
+matplotlib
+pandas
+# optional distributed harness: mpi4py
